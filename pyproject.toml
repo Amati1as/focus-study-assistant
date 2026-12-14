@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "focus-study-assistant"
+version = "1.0.0"
+description = "沉浸式桌面专注学习面板"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pillow>=10.0"]
+
+[project.scripts]
+focus-study = "focus_study.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/Amati1as/focus-study-assistant"
+Repository = "https://github.com/Amati1as/focus-study-assistant"
+
+[tool.setuptools.packages.find]
+include = ["focus_study*"]
