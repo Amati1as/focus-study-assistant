@@ -13,6 +13,20 @@
 
 ---
 
+## 宣传片
+
+<div align="center">
+  <a href="https://github.com/Amati1as/focus-study-assistant/blob/main/docs/focus-study-promo.mp4">
+    <img src="docs/promo-preview.gif" alt="专注学习助手官方宣传片动效预览" width="760" />
+  </a>
+  <p>
+    🎬 <a href="https://github.com/Amati1as/focus-study-assistant/blob/main/docs/focus-study-promo.mp4">观看完整 1080p 有声宣传片（28s）</a> ·
+    <a href="https://github.com/Amati1as/focus-study-assistant/raw/main/docs/focus-study-promo.mp4">下载高清 MP4</a>
+  </p>
+</div>
+
+---
+
 ## 界面预览
 
 <table>
@@ -46,7 +60,7 @@
 ```text
 focus-study-assistant/
 ├── assets/                   # 图标源文件与成品（SVG / PNG / ICO）
-├── docs/                     # README 预览截图
+├── docs/                     # 预览截图与官方宣传片
 ├── focus_study/              # Python 本地启动器与 HTTP 服务包
 │   ├── __init__.py
 │   ├── __main__.py           # 命令行入口（支持 --no-kiosk / --no-browser / --port）
